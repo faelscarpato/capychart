@@ -1,0 +1,7 @@
+{
+  "name": "CapyChart Elite",
+  "description": "A plataforma definitiva de geração de relatórios com gráficos e modernidade com Gemini 3 Pro e Tailwind CSS.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
